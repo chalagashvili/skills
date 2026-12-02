@@ -11,6 +11,7 @@ adds the checks that make the bigger target safe:
 - picks a rung on the 2x / 5x / 10x / 100x ladder and the lever to pull
 - divides the estimate by 30 and sorts blockers into real, inherited, and
   verification constraints
+- scans for brand-new tools and research past the model's training cutoff
 - locks the goal to a hard invariant, a proof bar, and a kill rule
 - rewrites your prompt and stops so you can review it
 

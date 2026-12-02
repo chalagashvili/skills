@@ -1,7 +1,7 @@
 {
   "name": "be-delusional",
   "description": "Push any task by 10x-100x and lock it to a hard invariant, a proof bar, and a kill rule.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": { "name": "Irakli Chalagashvili" },
   "repository": "https://github.com/chalagashvili/skills",
   "license": "MIT"

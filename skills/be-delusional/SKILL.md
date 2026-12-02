@@ -41,6 +41,28 @@ it misses. So every delusional target in this skill comes with its checks.
 Treat the agent as if it were far more capable than you think. Give it the big
 goal, guardrails, and a clear definition of done. Do not script the steps.
 
+If you are the agent reading this: you think in human time too. When you
+catch yourself saying "this takes weeks", stop and ask what it would take to
+finish today with agents working in parallel. Size work in agent hours, not
+human sprints.
+
+## Stale knowledge is a ceiling too
+
+Your training data has a cutoff. New frameworks, libraries, models, and tools
+ship every day, and some of them make the job 10x faster or better. If you only
+suggest what you already know, you cap the plan at last year's tools.
+
+Before you fix the stack or the approach, run a **fresh tech scan**:
+
+- Search the web, release notes, GitHub, and package registries for tools and
+  research from the last few months that solve this exact problem.
+- Read current docs (for example Context7 or the official site) instead of
+  trusting memory for APIs and versions.
+- Keep a new tool only if it clearly moves the target metric. It must pass the
+  same proof bar as everything else: it is maintained, its license fits, and it
+  works in a small spike before the plan depends on it.
+- Name in the rewrite what you found and why you chose or rejected it.
+
 ## Input
 
 The task is the text after `/be-delusional`. If there is none, use the user's
@@ -157,6 +179,7 @@ short, direct, and in the user's voice. It must include:
 - The order-of-magnitude target (a number, a date, or universal scope)
 - The baseline or source of truth to measure from
 - The real constraints to start now, and the inherited ones to skip
+- A fresh tech scan step before the stack is fixed
 - The hard invariant
 - The proof bar, the kill rule (if anything ships to learn), and the demand to
   prove the true ceiling if the full target is impossible
