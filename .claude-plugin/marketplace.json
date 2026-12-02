@@ -1,0 +1,11 @@
+{
+  "name": "chalagashvili-skills",
+  "owner": { "name": "Irakli Chalagashvili" },
+  "plugins": [
+    {
+      "name": "be-delusional",
+      "source": "./",
+      "description": "Push any task by 10x-100x and lock it to a hard invariant, a proof bar, and a kill rule."
+    }
+  ]
+}
